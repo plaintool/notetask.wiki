@@ -1,6 +1,6 @@
 ## Global Shortcuts (Main Window)
 
-**Ctrl + Shift + Delete** - Delete current group  
+>**Ctrl + Shift + Delete** - Delete current group  
 **Ctrl + Shift + F2** - Edit group tooltip  
 **Ctrl + F2** - Rename group  
 **F2** - Edit cell / Rename group (if on tab control)  
@@ -41,13 +41,13 @@
 
 ## Grid Editing Shortcuts
 
-**Enter** (in cell) - Finish editing (depends on setting "Enter submit")  
+>**Enter** (in cell) - Finish editing (depends on setting "Enter submit")  
 **Ctrl + Enter, Shift + Enter** (in columns task, note) - Insert new line in cell  
 **Escape** - Cancel editing
 
 ## Memo (Note Panel) Shortcuts
 
-**Ctrl + Tab** - Indent selected lines  
+>**Ctrl + Tab** - Indent selected lines  
 **Shift + Tab** - Outdent selected lines  
 **Ctrl + /** - Toggle comment or write line on empty with `//`  
 **Ctrl + -** - Toggle comment or write line on empty with with `--`  
@@ -60,7 +60,7 @@
 **Ctrl + Enter** (with selection) - Convert selected text to ASCII art
 
 ## Filter Box Shortcuts
-**Ctrl + A** - Select all  
+>**Ctrl + A** - Select all  
 **Ctrl + C** - Copy  
 **Ctrl + X** - Cut  
 **Ctrl + V** - Paste  
@@ -69,7 +69,7 @@
 
 ## Tags Editor Shortcuts
 
-**Ctrl + A** - Select all tags  
+>**Ctrl + A** - Select all tags  
 **Shift + Home** - Select all tags  
 **Shift + End** - Unselect all tags  
 **Shift + ←** or **Alt + ←** - Select left tag  
@@ -79,7 +79,7 @@
 
 ## Mouse Actions
 
-**Right-click** on grid - Open context menu (cut, copy, paste, etc.)  
+>**Right-click** on grid - Open context menu (cut, copy, paste, etc.)  
 **Right-click** on status bar - Open encoding/line ending/zoom menu  
 **Right-click** on tags - Copy/delete/color tag menu  
 **Ctrl + Click** on URL in memo - Open URL  
