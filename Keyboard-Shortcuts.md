@@ -18,7 +18,7 @@
 **Ctrl + V** - Paste  
 **Ctrl + A** - Select all  
 **Ctrl + F** - Open Find dialog  
-**Alt + F** - Go to filter / filter selected text / disable filter (in filter box)
+**Alt + F** - Go to filter / filter selected text / disable filter (in filter box)  
 **Ctrl + Tab** - Insert indent / Indent tasks  
 **Shift + Tab** - Outdent tasks  
 **Ctrl + PageUp** or **Alt + PageUp** - Move task(s) to top  
