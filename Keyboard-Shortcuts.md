@@ -1,86 +1,99 @@
 ## Global Shortcuts (Main Window)
 
->**Ctrl + Shift + Delete** - Delete current group  
-**Ctrl + Shift + F2** - Edit group tooltip  
-**Ctrl + F2** - Rename group  
-**F2** - Edit cell / Rename group (if on tab control)  
-**Ctrl + Insert** - Insert new group  
-**Ctrl + Shift + D** - Duplicate group  
-**Ctrl + Delete** - Delete selected tasks  
-**Ctrl + 1..9** - Switch to group 1-9  
-**Numpad +** - Next group  
-**Numpad -** - Previous group  
-**Delete** - Clear selection  
-**Ctrl + Z** - Undo  
-**Ctrl + Shift + Z** - Undo all changes  
-**Ctrl + X** - Cut  
-**Ctrl + C** - Copy  
-**Ctrl + V** - Paste  
-**Ctrl + A** - Select all  
-**Ctrl + F** - Open Find dialog  
-**Alt + F** - Go to filter / filter selected text / disable filter (in filter box)  
-**Ctrl + Tab** - Insert indent / Indent tasks  
-**Shift + Tab** - Outdent tasks  
-**Ctrl + PageUp** or **Alt + PageUp** - Move task(s) to top  
-**Ctrl + PageDown** or **Alt + PageDown** - Move task(s) to bottom  
-**Ctrl + ↑** or **Alt + ↑** - Move task(s) up  
-**Ctrl + ↓** or **Alt + ↓** - Move task(s) down  
-**Ctrl + ←** or **Alt + ←** - Move task(s) to left group  
-**Ctrl + →** or **Alt + →** - Move task(s) to right group  
-**Ctrl + Shift + ←** - Move group left  
-**Ctrl + Shift + →** - Move group right  
-**Ctrl + Shift + ↑** - Move to previous row (when editing)  
-**Ctrl + Shift + ↓** - Move to next row (when editing)  
-**Space** - Toggle task completion / favorite  
-**Escape** - Cancel editing / Clear selection  
-**Enter** - Edit cell / Complete editing / Toggle completion  
-**Home** - Move to first visible column  
-**End** - Move to last visible column  
-**Ctrl + Mouse Wheel** - Zoom in/out  
-**Middle Click + Ctrl** - Reset zoom to 100%
+| Action | Shortcut |
+|--------|----------|
+| Delete current group | `Ctrl + Shift + Delete` |
+| Edit group tooltip | `Ctrl + Shift + F2` |
+| Rename group | `Ctrl + F2` |
+| Edit cell / Rename group (if on tab control) | `F2` |
+| Insert new group | `Ctrl + Insert` |
+| Duplicate group | `Ctrl + Shift + D` |
+| Delete selected tasks | `Ctrl + Delete` |
+| Switch to group 1-9 | `Ctrl + 1..9` |
+| Next group | `Numpad +` |
+| Previous group | `Numpad -` |
+| Clear selection | `Delete` |
+| Undo | `Ctrl + Z` |
+| Undo all changes | `Ctrl + Shift + Z` |
+| Cut | `Ctrl + X` |
+| Copy | `Ctrl + C` |
+| Paste | `Ctrl + V` |
+| Select all | `Ctrl + A` |
+| Open Find dialog | `Ctrl + F` |
+| Go to filter / filter selected text / disable filter (in filter box) | `Alt + F` |
+| Insert indent / Indent tasks | `Ctrl + Tab` |
+| Outdent tasks | `Shift + Tab` |
+| Move task(s) to top | `Ctrl + PageUp` or `Alt + PageUp` |
+| Move task(s) to bottom | `Ctrl + PageDown` or `Alt + PageDown` |
+| Move task(s) up | `Ctrl + ↑` or `Alt + ↑` |
+| Move task(s) down | `Ctrl + ↓` or `Alt + ↓` |
+| Move task(s) to left group | `Ctrl + ←` or `Alt + ←` |
+| Move task(s) to right group | `Ctrl + →` or `Alt + →` |
+| Move group left | `Ctrl + Shift + ←` |
+| Move group right | `Ctrl + Shift + →` |
+| Move to previous row (when editing) | `Ctrl + Shift + ↑` |
+| Move to next row (when editing) | `Ctrl + Shift + ↓` |
+| Toggle task completion / favorite | `Space` |
+| Cancel editing / Clear selection | `Escape` |
+| Edit cell / Complete editing / Toggle completion | `Enter` |
+| Move to first visible column | `Home` |
+| Move to last visible column | `End` |
+| Zoom in/out | `Ctrl + Mouse Wheel` |
+| Reset zoom to 100% | `Ctrl + Middle Click` |
 
 ## Grid Editing Shortcuts
 
->**Enter** (in cell) - Finish editing (depends on setting "Enter submit")  
-**Ctrl + Enter, Shift + Enter** (in columns task, note) - Insert new line in cell  
-**Escape** - Cancel editing
+| Action | Shortcut |
+|--------|----------|
+| Finish editing (depends on setting "Enter submit") | `Enter` (in cell) |
+| Insert new line in cell | `Ctrl + Enter, Shift + Enter` (in columns task, note) |
+| Cancel editing | `Escape` |
 
 ## Memo (Note Panel) Shortcuts
 
->**Ctrl + Tab** - Indent selected lines  
-**Shift + Tab** - Outdent selected lines  
-**Ctrl + /** - Toggle comment or write line on empty with `//`  
-**Ctrl + -** - Toggle comment or write line on empty with with `--`  
-**Ctrl + 3** - Toggle comment or write line on empty with with `#`  
-**Ctrl + 8** - Toggle comment or write line on empty with with `*`  
-**Ctrl + ;** - Toggle comment or write line on empty with with `REM `  
-**Ctrl + 4** - Toggle comment or write line on empty with with `;`  
-**Ctrl + 6** - Toggle comment or write line on empty with with `::`  
-**Ctrl + '** - Toggle comment or write line on empty with with `'`  
-**Ctrl + Enter** (with selection) - Convert selected text to ASCII art
+| Action | Shortcut |
+|--------|----------|
+| Indent selected lines | `Ctrl + Tab` |
+| Outdent selected lines | `Shift + Tab` |
+| Toggle comment or write line on empty with `//` | `Ctrl + /` |
+| Toggle comment or write line on empty with with `--` | `Ctrl + -` |
+| Toggle comment or write line on empty with with `#` | `Ctrl + 3` |
+| Toggle comment or write line on empty with with `*` | `Ctrl + 8` |
+| Toggle comment or write line on empty with with `REM ` | `Ctrl + ;` |
+| Toggle comment or write line on empty with with `;` | `Ctrl + 4` |
+| Toggle comment or write line on empty with with `::` | `Ctrl + 6` |
+| Toggle comment or write line on empty with with `'` | `Ctrl + '` |
+| Convert selected text to ASCII art | `Ctrl + Enter` (with selection) |
 
 ## Filter Box Shortcuts
->**Ctrl + A** - Select all  
-**Ctrl + C** - Copy  
-**Ctrl + X** - Cut  
-**Ctrl + V** - Paste  
-**Delete** - Delete selection  
-**Escape** - Return focus to grid
+
+| Action | Shortcut |
+|--------|----------|
+| Select all | `Ctrl + A` |
+| Copy | `Ctrl + C` |
+| Cut | `Ctrl + X` |
+| Paste | `Ctrl + V` |
+| Delete selection | `Delete` |
+| Return focus to grid | `Escape` |
 
 ## Tags Editor Shortcuts
 
->**Ctrl + A** - Select all tags  
-**Shift + Home** - Select all tags  
-**Shift + End** - Unselect all tags  
-**Shift + ←** or **Alt + ←** - Select left tag  
-**Shift + →** or **Alt + →** - Unselect left tag  
-**Escape** - Return focus to grid  
-**Delete** - Delete tag / text  
+| Action | Shortcut |
+|--------|----------|
+| Select all tags | `Ctrl + A` |
+| Select all tags | `Shift + Home` |
+| Unselect all tags | `Shift + End` |
+| Select left tag | `Shift + ←` or `Alt + ←` |
+| Unselect left tag | `Shift + →` or `Alt + →` |
+| Return focus to grid | `Escape` |
+| Delete tag / text | `Delete` |
 
 ## Mouse Actions
 
->**Right-click** on grid - Open context menu (cut, copy, paste, etc.)  
-**Right-click** on status bar - Open encoding/line ending/zoom menu  
-**Right-click** on tags - Copy/delete/color tag menu  
-**Ctrl + Click** on URL in memo - Open URL  
-**Ctrl + Click** on URL in grid - Open URL
+| Action | Shortcut |
+|--------|----------|
+| Open context menu (cut, copy, paste, etc.) | `Right-click` on grid |
+| Open encoding/line ending/zoom menu | `Right-click` on status bar |
+| Copy/delete/color tag menu | `Right-click` on tags |
+| Open URL | `Ctrl + Click` on URL in memo |
+| Open URL | `Ctrl + Click` on URL in grid |
